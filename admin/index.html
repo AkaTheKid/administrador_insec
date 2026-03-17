@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración - INSEC</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <h1>🚀 Panel de Administración INSEC</h1>
+            <nav class="admin-nav">
+                <button class="nav-btn active" data-section="directivos">👥 Directivos</button>
+                <button class="nav-btn" data-section="noticias">📰 Noticias</button>
+            </nav>
+        </header>
+
+        <main class="admin-main">
+            <!-- Sección Directivos -->
+            <section id="directivos-section" class="admin-section active">
+                <div class="section-header">
+                    <h2>Gestión de Directivos</h2>
+                    <button class="btn-primary" id="btn-nuevo-directivo">+ Nuevo Directivo</button>
+                </div>
+                <div id="directivos-list" class="items-grid">
+                    <!-- Los directivos se cargarán aquí -->
+                </div>
+            </section>
+
+            <!-- Sección Noticias -->
+            <section id="noticias-section" class="admin-section">
+                <div class="section-header">
+                    <h2>Gestión de Noticias</h2>
+                    <button class="btn-primary" id="btn-nueva-noticia">+ Nueva Noticia</button>
+                </div>
+                <div id="noticias-list" class="items-grid">
+                    <!-- Las noticias se cargarán aquí -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal para Directivos -->
+    <div id="modal-directivo" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modal-directivo-titulo">Nuevo Directivo</h3>
+            <form id="form-directivo" enctype="multipart/form-data">
+                <input type="hidden" id="directivo-id">
+                
+                <div class="form-group">
+                    <label for="directivo-nombre">Nombre:</label>
+                    <input type="text" id="directivo-nombre" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="directivo-cargo">Cargo:</label>
+                    <input type="text" id="directivo-cargo" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="directivo-imagen">Imagen:</label>
+                    <input type="file" id="directivo-imagen" accept="image/*">
+                    <div id="directivo-imagen-preview" class="image-preview"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="directivo-descripcion">Descripción:</label>
+                    <textarea id="directivo-descripcion" rows="3"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="directivo-orden">Orden:</label>
+                    <input type="number" id="directivo-orden" value="1" min="1">
+                </div>
+                
+                <div class="form-group">
+                    <label for="directivo-clase">Tipo:</label>
+                    <select id="directivo-clase">
+                        <option value="">Normal</option>
+                        <option value="principal">Principal</option>
+                    </select>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">💾 Guardar</button>
+                    <button type="button" class="btn-secondary" onclick="cerrarModal('modal-directivo')">❌ Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal para Noticias -->
+    <div id="modal-noticia" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modal-noticia-titulo">Nueva Noticia</h3>
+            <form id="form-noticia" enctype="multipart/form-data">
+                <input type="hidden" id="noticia-id">
+                
+                <div class="form-group">
+                    <label for="noticia-titulo">Título:</label>
+                    <input type="text" id="noticia-titulo" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="noticia-fecha">Fecha:</label>
+                    <input type="date" id="noticia-fecha" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="noticia-descripcion">Descripción:</label>
+                    <textarea id="noticia-descripcion" rows="3" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="noticia-imagen">Imagen:</label>
+                    <input type="file" id="noticia-imagen" accept="image/*">
+                    <div id="noticia-imagen-preview" class="image-preview"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="noticia-enlace">Enlace:</label>
+                    <input type="url" id="noticia-enlace" placeholder="https://...">
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="noticia-destacada">
+                    <label for="noticia-destacada">Noticia Destacada</label>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">💾 Guardar</button>
+                    <button type="button" class="btn-secondary" onclick="cerrarModal('modal-noticia')">❌ Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+    <script src="js/directivos-admin.js"></script>
+    <script src="js/noticias-admin.js"></script>
+</body>
+</html>

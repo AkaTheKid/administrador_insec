@@ -1,0 +1,70 @@
+{
+  "noticias": [
+    {
+      "id": 1,
+      "titulo": "Colaboración Estratégica con Empresas Locales",
+      "fecha": "20 septiembre 2025",
+      "descripcion": "Hemos firmado nuevos convenios para ofrecer prácticas profesionales de alto nivel a nuestros estudiantes.",
+      "imagen": "/imagenes/slide.jpeg",
+      "enlace": "#",
+      "destacada": true
+    },
+    {
+      "id": 2,
+      "titulo": "Ganadores del Concurso de Innovación Tecnológica",
+      "fecha": "18 septiembre 2025",
+      "descripcion": "Estudiantes de la carrera de Operación de Computadoras premiados por su innovador proyecto de software.",
+      "imagen": "/imagenes/ceremonia.jpg",
+      "enlace": "#",
+      "destacada": true
+    },
+    {
+      "id": 3,
+      "titulo": "Inauguración de Nuevos Laboratorios de Inglés",
+      "fecha": "15 septiembre 2025",
+      "descripcion": "Modernos equipos y software de última generación para potenciar el aprendizaje del idioma.",
+      "imagen": "/imagenes/desfile.jpeg",
+      "enlace": "#",
+      "destacada": false
+    },
+    {
+      "id": 4,
+      "titulo": "Nuevo Programa de Becas 2025",
+      "fecha": "10 septiembre 2025",
+      "descripcion": "Convocatoria abierta para becas de excelencia académica y apoyo económico.",
+      "imagen": "/imagenes/becas.jpg",
+      "enlace": "#",
+      "destacada": true
+    }
+  ],
+  "directivos": [
+    {
+      "id": 1,
+      "nombre": "Jorge Alberto Muñoz",
+      "cargo": "Representante Legal",
+      "imagen": "/imagenes/directivos/jorge-munoz.jpg",
+      "descripcion": "Con más de 15 años de experiencia en el sector educativo.",
+      "orden": 1,
+      "clase": "principal"
+    },
+    {
+      "id": 2,
+      "nombre": "Claribel Cristina Cárdenas",
+      "cargo": "Directora Académica",
+      "imagen": "/imagenes/directivos/claribel-cardenas.jpg",
+      "descripcion": "Especialista en planificación y desarrollo curricular.",
+      "orden": 2,
+      "clase": ""
+    },
+    {
+      "id": 3,
+      "nombre": "José Manuel Muñoz",
+      "cargo": "Sub-director Administrativo",
+      "imagen": "/imagenes/directivos/jose-munoz.jpg",
+      "descripcion": "Experto en gestión y administración educativa.",
+      "orden": 3,
+      "clase": ""
+    }
+  ]
+ 
+}
